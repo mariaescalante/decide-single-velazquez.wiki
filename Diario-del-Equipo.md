@@ -1,13 +1,3 @@
-Añadir tiempo (p.ej., 15 min)  
-Iniciar temporizador  
-David Benavides edited this page on Sep 19, 2022 · 7 revisions  
-Pages 3  
-Modelo de portada  
-Diario del equipo  
-Documento del proyecto  
-Clone this wiki locally  
-[Enlace al repositorio del proyecto](https://github.com/mariaescalante/decide-single-velazquez.git)
-
 Esta es una plantilla propuesta para llevar el diario del equipo. Esta plantilla se puede modificar o adaptar según las necesidades pero el diario del equipo debe seguir las recomendaciones que se exponen en este documento y en el enunciado del "Proyecto de curso" que se encuentra disponible en la wiki de la asignatura.
 
 Es importante que no haga un diario con todas las decisiones que tome, solo incluya las que sean de interés para el desarrollo del proyecto en equipo.
