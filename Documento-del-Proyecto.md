@@ -69,6 +69,3 @@ Se presentará un ejercicio con una propuesta concreta de cambio en la que a par
 
 Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
 
-## Footer
-
-Como pongo esto en la wiki
