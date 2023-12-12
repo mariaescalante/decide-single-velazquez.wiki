@@ -12,27 +12,27 @@ Esta es una plantilla propuesta para llevar el diario del equipo. Esta plantilla
 
 Es importante que no haga un diario con todas las decisiones que tome, solo incluya las que sean de interés para el desarrollo del proyecto en equipo.
 
-Nombre del proyecto, por ejemplo: `decide-full-guadalquivir-1`  
+# Nombre del proyecto, por ejemplo: `decide-full-guadalquivir-1`  
 (Usar el nombre del proyecto siguiendo el patrón indicado)
 
 Grupo X (1, 2 o 3 según corresponda)  
 Curso escolar: 2021/2022  
 Asignatura: Evolución y gestión de la configuración  
-Miembros del grupo (en orden alfabético según apellido):  
+## Miembros del grupo (en orden alfabético según apellido):  
 - Apellidos, nombre  
 - Apellidos, nombre  
 - Apellidos, nombre  
 - Apellidos, nombre  
 - Apellidos, nombre  
 
-Resumen de total de reuniones empleadas en el equipo  
+# Resumen de total de reuniones empleadas en el equipo  
 Total de reuniones: TR  
 Total de reuniones presenciales: TRP  
 Total de reuniones virtuales: TRV  
 Total de tiempo empleado en reuniones presenciales: TTRP  
 Total de tiempo empleado en reuniones virtuales: TTRV  
 
-Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
+# Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 
 ## ACTA 2021-01  
 (Usar el formato año-identificador para poner número al acta. En dicho identificador se recomienda usar un número incremental. La primera reunión deberá tener los acuerdos tomados para el "acta fundacional" según lo que se refleja en el enunciado del proyecto)
