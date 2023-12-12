@@ -12,7 +12,7 @@ Esta es una plantilla propuesta para llevar el diario del equipo. Esta plantilla
 
 Es importante que no haga un diario con todas las decisiones que tome, solo incluya las que sean de interés para el desarrollo del proyecto en equipo.
 
-# Nombre del proyecto, por ejemplo: `decide-full-guadalquivir-1`  
+# Nombre del proyecto, por ejemplo: `decide-single-velazquez`  
 (Usar el nombre del proyecto siguiendo el patrón indicado)
 
 Grupo X (1, 2 o 3 según corresponda)  
