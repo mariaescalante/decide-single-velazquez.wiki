@@ -1,5 +1,3 @@
-# Documento del proyecto
-
 Añadir tiempo (p.ej., 15 min) Iniciar temporizador David Benavides edited this page on Sep 19, 2022 · 12 revisions Pages 3 Modelo de portada Diario del equipo Documento del proyecto Clone this wiki locally [Enlace al repositorio del proyecto](https://github.com/EGCETSII/Entregables.wiki.git)
 
 El documento del proyecto debe ser un documento que sintetice los aspectos del proyecto elegido para su desarrollo con respecto a los temas vistos en clases.
