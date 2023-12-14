@@ -4,3 +4,5 @@ El proyecto se ha basado en crear incrementos funcionales a un proyecto ya exist
 
 Enlaces de interés:
 - Proyecto decide: https://github.com/EGCETSII/decide
+- Diario del equipo: https://github.com/mariaescalante/decide-single-velazquez/wiki/Diario-del-Equipo
+- Documento del proyecto: https://github.com/mariaescalante/decide-single-velazquez/wiki/Documento-del-Proyecto
