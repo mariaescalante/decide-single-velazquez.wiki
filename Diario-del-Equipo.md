@@ -1,7 +1,9 @@
 # `decide-single-velazquez`  
 
 Grupo 2
+
 Curso escolar: 2023/2024  
+
 Asignatura: Evolución y Gestión de la Configuración  
 ## Miembros del grupo (en orden alfabético según apellido):  
 - Diáñez Suárez, Daniel  
