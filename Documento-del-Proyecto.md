@@ -2,49 +2,33 @@
 
 A continuación se sintetizaran distintos aspectos relacionados con el desarrollo del proyecto 
 
+# Indicadores del proyecto
 
-Debe tener claramente identificados los nombres y apellidos de cada componente, grupo al que pertenecen (1, 2, o 3 mañana o tarde), curso académico, nombre del proyecto (seguir la política de nombres). Use [este modelo de portada](#) para el documento del proyecto y alójelo en su repositorio o en una página del wiki de la asignatura.
-
-Debe ser un documento elaborado en formato wiki.
-
-Debe ser un documento presentado de manera profesional guardando la forma en los estilos y contenidos y con el máximo nivel de rigor académico y profesional.
-
-Este curso se recomienda que el documento se aloje o bien en el wiki de la asignatura o bien en el repositorio del proyecto usando para ello el lenguaje de markdown que ofrece github.
-
-Tenga en cuenta los siguientes comentarios generales:
-
-- Siempre diferencie claramente las secciones y subsecciones y para ello use etiquetas de encabezado como las que se disponen en los lenguajes tipo markdown
-
-## Apartados del documento
-
-El documento del proyecto tendrá (al menos) que sintetizar los siguientes apartados:
-
-### Indicadores del proyecto
-(debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces)
-
-| Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
-| --- | --- | --- | --- | --- | --- | --- |
-| Apellidos, nombre | HH | XX | YY | ZZ | II | Descripción breve |
-| Apellidos, nombre | HH | XX | YY | ZZ | II | Descripción breve |
-| Apellidos, nombre | HH | XX | YY | ZZ | II | Descripción breve |
-| TOTAL | tHH | tXX | tYY | tZZ | tII | Descripción breve |
-
-La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
+La siguiente tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
 - Horas: número de horas empleadas en el proyecto
 - Commits: solo contar los commits hechos por miembros del equipo, no los commits previos
 - LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
 - Test: solo contar los test realizados por el equipo nuevos
 - Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
-- Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
+- Incremento: incremento funcional del que se ha hecho cargo el miembro del proyecto
+
+(debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces)
+
+| Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
+| --- | --- | --- | --- | --- | --- | --- |
+| Diález Suárez, Daniel | HH | XX | YY | ZZ | II | Descripción breve |
+| Escalante Ramos, María | HH | XX | YY | ZZ | II | Descripción breve |
+| García Galocha, Rafael David | HH | XX | YY | ZZ | II | Descripción breve |
+| García Sánchez-Hermosilla, Alejandro | HH | XX | YY | ZZ | II | Descripción breve |
+| León Madroñal, Juan Carlos | HH | XX | YY | ZZ | II | Descripción breve |
+| TOTAL | tHH | tXX | tYY | tZZ | tII | Descripción breve |
+
 
 ### Integración con otros equipos
 
-Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
+Debido a que se trata de un proyecto single, el equipo no se ha integrado con ningún otro equipo.
 
-- Nombre-del-equipo: breve descripción de la integración
-- Nombre-del-equipo: breve descripción de la integración
-- Nombre-del-equipo: breve descripción de la integración
 
 ### Resumen ejecutivo (800 palabras aproximadamente)
 
