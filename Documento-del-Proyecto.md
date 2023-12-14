@@ -1,5 +1,7 @@
-# ´Nombre del proyecto: decide-single-velazquez´
-El documento del proyecto debe ser un documento que sintetice los aspectos del proyecto elegido para su desarrollo con respecto a los temas vistos en clases.
+# `Nombre del proyecto: decide-single-velazquez`
+
+A continuación se sintetizaran distintos aspectos relacionados con el desarrollo del proyecto 
+
 
 Debe tener claramente identificados los nombres y apellidos de cada componente, grupo al que pertenecen (1, 2, o 3 mañana o tarde), curso académico, nombre del proyecto (seguir la política de nombres). Use [este modelo de portada](#) para el documento del proyecto y alójelo en su repositorio o en una página del wiki de la asignatura.
 
