@@ -1,15 +1,5 @@
 # `Nombre del proyecto: decide-single-velazquez`
 
-- [Indicadores del proyecto](#indicadores-del-proyecto)
-- [Integración con otros equipos](#integraci-n-con-otros-equipos)
-- [Resumen ejecutivo (800 palabras aproximadamente)](#resumen-ejecutivo--800-palabras-aproximadamente-)
-- [Descripción del sistema (1.500 palabras aproximadamente)](#descripci-n-del-sistema--1500-palabras-aproximadamente-)
-- [Visión global del proceso de desarrollo (1.500 palabras aproximadamente)](#visi-n-global-del-proceso-de-desarrollo--1500-palabras-aproximadamente-)
-- [Entorno de desarrollo (800 palabras aproximadamente)](#entorno-de-desarrollo--800-palabras-aproximadamente-)
-- [Ejercicio de propuesta de cambio](#ejercicio-de-propuesta-de-cambio)
-- [Conclusiones y trabajo futuro](#conclusiones-y-trabajo-futuro)
-  * [Trabajo Futuro](#trabajo-futuro)
-
 A continuación se sintetizaran distintos aspectos relacionados con el desarrollo del proyecto 
 
 # Indicadores del proyecto
