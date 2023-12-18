@@ -6,7 +6,7 @@ A continuación se sintetizaran distintos aspectos relacionados con el desarroll
 
 La siguiente tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
-- Horas: número de horas empleadas en el proyecto
+- Horas: número de horas empleadas en el pro### ## # ## yecto
 - Commits: solo contar los commits hechos por miembros del equipo, no los commits previos
 - LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
 - Test: solo contar los test realizados por el equipo nuevos
@@ -228,6 +228,26 @@ Los pasos a seguir son los siguientes:
 * La pull request será revisada por otro miembro del equipo, quien la aprobará si todo está en orden 
 
 ### Conclusiones y trabajo futuro
+El proyecto EGC ha sido un hito clave en la evolución de nuestra plataforma, concentrándose en la modernización y fortalecimiento del módulo de autenticación. A lo largo de este proceso, hemos alcanzado mejoras significativas en la experiencia del usuario y la seguridad de las cuentas. La colaboración efectiva entre los miembros del equipo ha sido fundamental para el éxito del proyecto, facilitando la implementación de nuevas funcionalidades y la optimización de procesos existentes.
 
-Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
+La adopción de metodologías ágiles ha demostrado ser esencial para la gestión eficiente del ciclo de desarrollo. La gestión de incidencias (mediante issues de GitHub) ha permitido al equipo responder de manera efectiva a los cambios y requisitos emergentes. La implementación de herramientas modernas como Git y Docker ha contribuido a un entorno de desarrollo coherente y sostenible. El uso de GitHub Actions para integración continua (CI) ha permitido la detección temprana de errores, asegurando la calidad del código antes de la fusión en la rama principal. La automatización del proceso de despliegue (CD) también usando GitHub Actions ha garantizando despliegues consistentes y seguros en entornos de producción (Render).
+
+En resumen, el proyecto EGC ha alcanzado sus objetivos al mejorar la funcionalidad y adoptar prácticas modernas de desarrollo. La combinación de metodologías ágiles, herramientas de CI/CD, y una gestión efectiva de incidencias ha fortalecido nuestra capacidad para ofrecer una experiencia segura y eficiente a nuestros usuarios. La plataforma está ahora preparada para enfrentar futuros desafíos, y las propuestas de mejora identificadas aseguran que sigamos siendo líderes en seguridad y adaptabilidad.
+
+#### Trabajo Futuro
+
+A pesar de los logros alcanzados en el proyecto EGC, reconocemos que la mejora continua es esencial en un entorno digital en constante evolución. Algunas áreas que podrían ser consideradas para futuras mejoras incluyen:
+
+1.  **Integración de Autenticación Multifactor (MFA):** Expandir las opciones de autenticación multifactor, como el uso de aplicaciones de autenticación móvil, para ofrecer a los usuarios más opciones y fortalecer aún más la seguridad.
+    
+2.  **Implementación de Auditoría de Seguridad:** Desarrollar un sistema de auditoría que registre y monitorice eventos de seguridad relevantes, proporcionando una visión detallada de la actividad del sistema.
+    
+3.  **Refuerzo de Políticas de Contraseña:** Mejorar las políticas de contraseñas, como la longitud mínima y la complejidad, para garantizar contraseñas más robustas y resistentes a ataques.
+    
+4.  **Exploración de Tecnologías Emergentes:** Mantenerse al tanto de las tecnologías emergentes en autenticación y seguridad para evaluar su aplicabilidad y beneficios potenciales para la plataforma.
+    
+5.  **Diseño Responsive**: Mejorar el estilo de la web para que los usuarios puedan disfrutar de una buena UX también en dispositivos móviles.
+
+Estas propuestas de mejora, combinadas con la gestión eficiente de incidencias, CI/CD robusto y una atención continua a las mejores prácticas, consolidarían aún más nuestra posición como líderes en seguridad y eficiencia. La agilidad del equipo y la capacidad para adaptarse a las nuevas
+
 
