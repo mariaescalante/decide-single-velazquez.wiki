@@ -191,7 +191,43 @@ En conclusión, la configuración del entorno de desarrollo en el proyecto EGC h
 
 ### Ejercicio de propuesta de cambio
 
-Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
+Con el objetivo de ilustrar un proceso de cambio en el sistema, vamos a proponer la implementación de una funcionalidad adicional para mejorar la seguridad. En este caso, la propuesta será: Integración de Autenticación Biométrica. 
+
+Los pasos a seguir son los siguientes: 
+
+1.- Creación de Issue en GitHub: 
+
+* Crear una nueva Issue en GitHub utilizando la plantilla Feature para documentar y asignar la tarea 
+
+2.- Rellenar Plantilla de la Issue: 
+
+* Completar todos los campos de la plantilla Feature para proporcionar claras instrucciones a la persona asignada. 
+
+3.- Creación de la Rama: 
+
+* Crear una nueva rama, partiendo de develop, con el nombre feature/autenticacion-biometrica 
+
+4.- Desarrollo en un Entorno de Desarrollo: 
+
+* Trabajar en la nueva rama utilizando un entorno de desarrollo, nosotros usamos VSCode 
+
+* Modificar o añadir los archivos necesarios en el módulo de Autenticación para incorporar las funciones de autenticación biométrica 
+
+5.- Commits con Formato Adecuado: 
+
+* Realizar commits con el formato correcto, por ejemplo: git commit –m "feat: implementado autenticacion biometrica". 
+
+6.- Pruebas Unitarias: 
+
+* Realizar pruebas unitarias para asegurar la funcionalidad antes de subir los cambios a develop, acompañadas de commits específicos, por ejemplo: git commit –m "test: bio auth unit tests". 
+
+7.- Pull Request en GitHub: 
+
+* Crear una pull request desde GitHub para que otro miembro del equipo revise y apruebe los cambios. 
+
+8.- Revisión y Aprobación: 
+
+* La pull request será revisada por otro miembro del equipo, quien la aprobará si todo está en orden 
 
 ### Conclusiones y trabajo futuro
 
