@@ -28,3 +28,4 @@ El proyecto se ha basado en crear incrementos funcionales a un proyecto ya exist
 - [Diario del equipo](https://github.com/mariaescalante/decide-single-velazquez/wiki/Diario-del-Equipo)
 - [Documento del proyecto](https://github.com/mariaescalante/decide-single-velazquez/wiki/Documento-del-Proyecto)
 - [Sistema en Dockerhub](https://hub.docker.com/r/marescram3/decide-single-velazquez)
+- [Análisis de Codacy](https://app.codacy.com/gh/mariaescalante/decide-single-velazquez/dashboard)
