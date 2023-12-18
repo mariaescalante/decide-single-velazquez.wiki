@@ -102,7 +102,7 @@ La integración con los otros subsistemas se ha llevado a cabo mediante el uso d
 Las funcionalidades desarrolladas en este proyecto por cada persona han sido: 
 
  
-Daniel Díaz Suarez: 
+Daniel Diañez Suarez: 
 
 -> Consultar y editar perfil. 
 
