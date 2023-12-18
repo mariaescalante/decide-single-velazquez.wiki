@@ -19,7 +19,7 @@ La siguiente tabla contiene la información de cada miembro del proyecto y el to
 | --- | --- | --- | --- | --- | --- | --- |
 | García Galocha, Rafael David | 61 | 39 | 437 | 6 | 6 | Ha añadido la funcionalidad de recuperar contraseña y cambio de contraseña periódico |
 | García Sánchez-Hermosilla, Alejandro | 62 | 92 | 19661 | 7 | 13 | Ha añadido la funcionalidad de 2FA para el login y el bloqueo de cuenta |
-| León Madroñal, Juan Carlos | 62 | 50 | 976 | 7 | 7 | Ha añadido la funcionalidad de login con certificado digital y aviso de inicio de sesión |
+| León Madroñal, Juan Carlos | 62 | 50 | 976 | 7 | 7 | Ha añadido la funcionalidad de login con certificado digital, aviso por email de inicio de sesión y registro de inicios de sesión |
 | TOTAL | 185 | 181 | 21074| 20 | 26 | Funcionalidades de autenticación y seguridad |
 
 
