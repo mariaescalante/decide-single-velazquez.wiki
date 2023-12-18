@@ -17,12 +17,10 @@ La siguiente tabla contiene la información de cada miembro del proyecto y el to
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | --- | --- | --- | --- | --- | --- | --- |
-| Diález Suárez, Daniel | HH | XX | YY | ZZ | II | Descripción breve |
-| Escalante Ramos, María | HH | XX | YY | ZZ | II | Descripción breve |
-| García Galocha, Rafael David | HH | XX | YY | ZZ | II | Descripción breve |
-| García Sánchez-Hermosilla, Alejandro | HH | XX | YY | ZZ | II | Descripción breve |
-| León Madroñal, Juan Carlos | HH | XX | YY | ZZ | II | Descripción breve |
-| TOTAL | tHH | tXX | tYY | tZZ | tII | Descripción breve |
+| García Galocha, Rafael David | 61 | 39 | 437 | 6 | 6 | Ha añadido la funcionalidad de recuperar contraseña y cambio de contraseña periódico |
+| García Sánchez-Hermosilla, Alejandro | 62 | 92 | 19661 | 7 | 13 | Ha añadido la funcionalidad de 2FA para el login y el bloqueo de cuenta |
+| León Madroñal, Juan Carlos | 62 | 50 | 976 | 7 | 7 | Ha añadido la funcionalidad de login con certificado digital y aviso de inicio de sesión |
+| TOTAL | 185 | 181 | 3374 | 20 | 26 | Funcionalidades de autenticación y seguridad |
 
 
 ### Integración con otros equipos
