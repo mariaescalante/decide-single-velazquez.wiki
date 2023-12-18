@@ -24,7 +24,7 @@ El proyecto se ha basado en crear incrementos funcionales a un proyecto ya exist
 ## Enlaces de Interés
 
 - [Repositorio de Código](https://github.com/mariaescalante/decide-single-velazquez)
-- [Sistema Desplegado en render](https://decide-single-velazquez.onrender.com/)
+- [Sistema Desplegado en render](https://decide-single-velazquez.onrender.com/authentication/login2/)
 - [Diario del equipo](https://github.com/mariaescalante/decide-single-velazquez/wiki/Diario-del-Equipo)
 - [Documento del proyecto](https://github.com/mariaescalante/decide-single-velazquez/wiki/Documento-del-Proyecto)
 - [Sistema en Dockerhub](https://hub.docker.com/r/marescram3/decide-single-velazquez)
