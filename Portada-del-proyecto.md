@@ -15,9 +15,11 @@ El proyecto se ha basado en crear incrementos funcionales a un proyecto ya exist
 
 **Ordenados alfabéticamente según apellido:**
 
-- García Galocha, Rafael David: 10
-- García Sánchez-Hermosilla, Alejandro: 10
-- León Madroñal, Juan Carlos: 10
+| Miembro                                    | Implicación |
+| ------------------------------------------ | ----------- |
+| García Galocha, Rafael David                | [10]        |
+| García Sánchez-Hermosilla, Alejandro        | [10]        |
+| León Madroñal, Juan Carlos                  | [10]        |
 
 ## Enlaces de Interés
 
