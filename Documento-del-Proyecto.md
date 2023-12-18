@@ -33,12 +33,12 @@ La siguiente tabla contiene la información de cada miembro del proyecto y el to
 | TOTAL | 185 | 181 | 21074| 20 | 26 | Funcionalidades de autenticación y seguridad |
 
 
-### Integración con otros equipos
+# Integración con otros equipos
 
 Debido a que se trata de un proyecto single, el equipo no se ha integrado con ningún otro equipo.
 
 
-### Resumen ejecutivo (800 palabras aproximadamente)
+# Resumen ejecutivo (800 palabras aproximadamente)
 
 El proyecto EGC ha marcado un hito significativo en la mejora y modernización del módulo de autenticación de nuestra plataforma, introduciendo una serie de funcionalidades clave para optimizar la experiencia del usuario y reforzar la seguridad de las cuentas. Estas innovaciones, implementadas por distintos colaboradores, han sido cuidadosamente diseñadas para abordar diversos aspectos, desde la simplificación del registro hasta la introducción de capas adicionales de seguridad. 
 
@@ -146,7 +146,7 @@ Alejandro García Sánchez Hermosilla:
 En conclusión, el proyecto EGC ha llevado a cabo una transformación profunda, fortaleciendo la posición de nuestra plataforma como un entorno seguro y eficiente. La colaboración interdisciplinaria ha resultado en cambios que no solo cumplen con las expectativas actuales, sino que también sientan las bases para futuras innovaciones en la gestión de usuarios y la seguridad en línea. La evolución continua de nuestro sistema es un testimonio de nuestro compromiso con la excelencia y la seguridad en el servicio que ofrecemos a nuestros usuarios. La implementación de estas mejoras no solo garantiza la seguridad de los datos de nuestros usuarios, sino que también establece un estándar para la industria en cuanto a funcionalidad y experiencia del usuario. 
 
 
-### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+# Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 
 El proyecto EGC ha sido un viaje integral en el desarrollo de software, marcado por una metodología ágil, colaboración interdisciplinaria y la implementación de tecnologías avanzadas para lograr un ciclo de desarrollo eficiente y sostenible. Desde la concepción de la idea hasta la implementación en producción, cada fase del proceso ha sido gestionada con atención a las mejores prácticas y la adopción de herramientas modernas. 
 
@@ -175,7 +175,7 @@ La monitorización continua sería clave para evaluar el rendimiento en tiempo r
 En conclusión, el proceso de desarrollo en el proyecto EGC se ha destacado por su enfoque integral, incorporando metodologías ágiles, colaboración estrecha y el uso de herramientas avanzadas. Este enfoque ha permitido la implementación exitosa de funcionalidades innovadoras y la adaptación continua a las necesidades cambiantes del usuario y del sistema. La combinación de herramientas como Git, Docker, Vagrant, y tecnologías como PostgreSQL y Django ha creado un entorno eficiente y sostenible para el desarrollo de software de alta calidad. 
 
 
-### Entorno de desarrollo (800 palabras aproximadamente)
+# Entorno de desarrollo (800 palabras aproximadamente)
 
 El entorno de desarrollo en el proyecto EGC ha sido cuidadosamente orquestado para establecer una plataforma eficiente y uniforme que permita el éxito colaborativo del equipo. En este proceso, Git ha desempeñado un papel central como sistema de control de versiones, específicamente utilizando la versión 2.33.0. La instalación de Git se lleva a cabo mediante la ejecución de los comandos sudo apt update y sudo apt install git, asegurando así la coherencia en el seguimiento y gestión de las versiones del código fuente a lo largo del proyecto. 
 
@@ -197,7 +197,7 @@ En conclusión, la configuración del entorno de desarrollo en el proyecto EGC h
 
  
 
-### Ejercicio de propuesta de cambio
+# Ejercicio de propuesta de cambio
 
 Con el objetivo de ilustrar un proceso de cambio en el sistema, vamos a proponer la implementación de una funcionalidad adicional para mejorar la seguridad. En este caso, la propuesta será: Integración de Autenticación Biométrica. 
 
@@ -237,14 +237,14 @@ Los pasos a seguir son los siguientes:
 
 * La pull request será revisada por otro miembro del equipo, quien la aprobará si todo está en orden 
 
-### Conclusiones y trabajo futuro
+# Conclusiones y trabajo futuro
 El proyecto EGC ha sido un hito clave en la evolución de nuestra plataforma, concentrándose en la modernización y fortalecimiento del módulo de autenticación. A lo largo de este proceso, hemos alcanzado mejoras significativas en la experiencia del usuario y la seguridad de las cuentas. La colaboración efectiva entre los miembros del equipo ha sido fundamental para el éxito del proyecto, facilitando la implementación de nuevas funcionalidades y la optimización de procesos existentes.
 
 La adopción de metodologías ágiles ha demostrado ser esencial para la gestión eficiente del ciclo de desarrollo. La gestión de incidencias (mediante issues de GitHub) ha permitido al equipo responder de manera efectiva a los cambios y requisitos emergentes. La implementación de herramientas modernas como Git y Docker ha contribuido a un entorno de desarrollo coherente y sostenible. El uso de GitHub Actions para integración continua (CI) ha permitido la detección temprana de errores, asegurando la calidad del código antes de la fusión en la rama principal. La automatización del proceso de despliegue (CD) también usando GitHub Actions ha garantizando despliegues consistentes y seguros en entornos de producción (Render).
 
 En resumen, el proyecto EGC ha alcanzado sus objetivos al mejorar la funcionalidad y adoptar prácticas modernas de desarrollo. La combinación de metodologías ágiles, herramientas de CI/CD, y una gestión efectiva de incidencias ha fortalecido nuestra capacidad para ofrecer una experiencia segura y eficiente a nuestros usuarios. La plataforma está ahora preparada para enfrentar futuros desafíos, y las propuestas de mejora identificadas aseguran que sigamos siendo líderes en seguridad y adaptabilidad.
 
-#### Trabajo Futuro
+## Trabajo Futuro
 
 A pesar de los logros alcanzados en el proyecto EGC, reconocemos que la mejora continua es esencial en un entorno digital en constante evolución. Algunas áreas que podrían ser consideradas para futuras mejoras incluyen:
 
