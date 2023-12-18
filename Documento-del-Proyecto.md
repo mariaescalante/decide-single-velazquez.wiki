@@ -1,14 +1,14 @@
 # `Nombre del proyecto: decide-single-velazquez`
 
 - [Indicadores del proyecto](#indicadores-del-proyecto)
-    + [Integración con otros equipos](#integraci-n-con-otros-equipos)
-    + [Resumen ejecutivo (800 palabras aproximadamente)](#resumen-ejecutivo--800-palabras-aproximadamente-)
-    + [Descripción del sistema (1.500 palabras aproximadamente)](#descripci-n-del-sistema--1500-palabras-aproximadamente-)
-    + [Visión global del proceso de desarrollo (1.500 palabras aproximadamente)](#visi-n-global-del-proceso-de-desarrollo--1500-palabras-aproximadamente-)
-    + [Entorno de desarrollo (800 palabras aproximadamente)](#entorno-de-desarrollo--800-palabras-aproximadamente-)
-    + [Ejercicio de propuesta de cambio](#ejercicio-de-propuesta-de-cambio)
-    + [Conclusiones y trabajo futuro](#conclusiones-y-trabajo-futuro)
-      - [Trabajo Futuro](#trabajo-futuro)
+- [Integración con otros equipos](#integraci-n-con-otros-equipos)
+- [Resumen ejecutivo (800 palabras aproximadamente)](#resumen-ejecutivo--800-palabras-aproximadamente-)
+- [Descripción del sistema (1.500 palabras aproximadamente)](#descripci-n-del-sistema--1500-palabras-aproximadamente-)
+- [Visión global del proceso de desarrollo (1.500 palabras aproximadamente)](#visi-n-global-del-proceso-de-desarrollo--1500-palabras-aproximadamente-)
+- [Entorno de desarrollo (800 palabras aproximadamente)](#entorno-de-desarrollo--800-palabras-aproximadamente-)
+- [Ejercicio de propuesta de cambio](#ejercicio-de-propuesta-de-cambio)
+- [Conclusiones y trabajo futuro](#conclusiones-y-trabajo-futuro)
+  * [Trabajo Futuro](#trabajo-futuro)
 
 A continuación se sintetizaran distintos aspectos relacionados con el desarrollo del proyecto 
 
@@ -16,7 +16,7 @@ A continuación se sintetizaran distintos aspectos relacionados con el desarroll
 
 La siguiente tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
-- Horas: número de horas empleadas en el pro### ## # ## yecto
+- Horas: número de horas empleadas en el proyecto
 - Commits: solo contar los commits hechos por miembros del equipo, no los commits previos
 - LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
 - Test: solo contar los test realizados por el equipo nuevos
@@ -65,7 +65,7 @@ La seguridad de las cuentas ha experimentado un impulso sustancial con la implem
 En resumen, el proyecto EGC ha transformado significativamente el módulo de autenticación, posicionando nuestra plataforma en la vanguardia de la seguridad y la experiencia del usuario. Estas funcionalidades no solo cumplen con las expectativas actuales, sino que también sientan las bases para futuras innovaciones en la gestión de usuarios y la seguridad en línea. La colaboración de diferentes equipos ha dado como resultado un conjunto coherente de mejoras que, en conjunto, fortalecen la posición de nuestra plataforma como un entorno seguro y accesible para todos los usuarios. 
 
  
-### Descripción del sistema (1.500 palabras aproximadamente)
+# Descripción del sistema (1.500 palabras aproximadamente)
 
 La transformación llevada a cabo en el proyecto EGC ha marcado un hito significativo en la evolución de nuestra plataforma, redefiniendo su arquitectura y funcionalidad con un enfoque destacado en la modernización y el reforzamiento de la seguridad. Desde una perspectiva funcional y arquitectónica, el sistema desarrollado ha sido diseñado de manera minuciosa para abordar desafíos específicos, mejorando sustancialmente tanto la experiencia del usuario como la integridad del sistema. 
 
